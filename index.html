@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./CSS/theme.css">
+  <link rel="stylesheet" href="./CSS/base.css">
+  <link rel="stylesheet" href="./CSS/styles.css">
+  <link rel="stylesheet" href="./CSS/pages.css">
+  <script src="https://kit.fontawesome.com/93b62a3825.js" crossorigin="anonymous"></script>
+  <title>folio | Portfolio</title>
+</head>
+<body>
+  <div class="theme-panel open">
+    <div class="theme-body">
+      <span>Change Theme</span>
+      <div class="btn-group">
+        <button type="button" data-toggle="light" class="switcher-btn active">Light</button>
+        <button type="button" data-toggle="dark" class="switcher-btn">Dark</button>
+      </div>
+      <button type="button" class="theme-tab" aria-label="Toggle theme panel">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+    </div>
+  </div>
+
+  <main class="site-wrapper">
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="brand-logo">
+          <a href="./index.html"><h2>folio.</h2></a>
+        </div>
+
+        <div class="navbar-nav">
+          <ul class="ul-defaults-none main-menu">
+            <li class="nav-item" data-open="about" role="button" tabindex="0">About Me</li>
+            <li class="nav-item" data-open="contact" role="button" tabindex="0">Contact</li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero-bg">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">Creative front-end portfolio</div>
+          <div class="code-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h1 class="header-lg">Clean builds with bold interaction.</h1>
+          <div class="sub-header">
+            I create meaningful static sites, interfaces, and interactive details for brands and products.
+            <br>
+            Give your customers an experience that feels sharp, fast, and memorable.
+          </div>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary round-pill" data-open="contact">
+              Let's talk now
+            </button>
+            <button type="button" class="btn btn-ghost round-pill" data-open="about">
+              About me
+            </button>
+          </div>
+          <div class="hero-metrics" aria-label="Portfolio highlights">
+            <div>
+              <strong>08</strong>
+              <span>featured builds</span>
+            </div>
+            <div>
+              <strong>03</strong>
+              <span>focus areas</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>static polish</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-section">
+      <div class="container search-container">
+        <div class="section-heading">
+          <span>Selected work</span>
+          <h2>Projects with bite-sized detail and polished previews.</h2>
+        </div>
+
+        <div class="portfolio-controls">
+          <label for="search" class="search-label">
+            <input autocomplete="off" id="search" type="search" class="search-input" placeholder="Search work...">
+            <i class="fas fa-search"></i>
+          </label>
+
+          <ul class="portfolio-filter-nav ul-defaults-none">
+            <li data-filter="all" class="filter-link active">All Work</li>
+            <li data-filter="web" class="filter-link">Web Development</li>
+            <li data-filter="app" class="filter-link">App Development</li>
+            <li data-filter="ui" class="filter-link">UI Design</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-card" data-item="web" data-open="web-1" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-1.jpg" alt="Food website preview">
+            <div class="card-popup-box">
+              <div>Web Development</div>
+              <h3>Food website</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-item="web" data-open="web-2" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-2.jpg" alt="Restaurant landing page preview">
+            <div class="card-popup-box">
+              <div>Web Development</div>
+              <h3>Restaurant landing page</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-item="web" data-open="web-3" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-3.jpg" alt="Product website preview">
+            <div class="card-popup-box">
+              <div>Web Development</div>
+              <h3>Product website</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-item="ui" data-open="ui-1" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-4.jpg" alt="Mobile app interface preview">
+            <div class="card-popup-box">
+              <div>UI Design</div>
+              <h3>Mobile app interface</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-item="app" data-open="app-1" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-5.jpg" alt="Booking app preview">
+            <div class="card-popup-box">
+              <div>App Development</div>
+              <h3>Booking app</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-item="app" data-open="app-2" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-6.jpg" alt="Fitness app preview">
+            <div class="card-popup-box">
+              <div>App Development</div>
+              <h3>Fitness app</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-item="app" data-open="app-3" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-7.jpg" alt="Food delivery app preview">
+            <div class="card-popup-box">
+              <div>App Development</div>
+              <h3>Food delivery app</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-item="ui" data-open="ui-2" role="button" tabindex="0">
+          <div class="card-body">
+            <img src="./assets/portfolio-8.jpg" alt="Dashboard UI preview">
+            <div class="card-popup-box">
+              <div>UI Design</div>
+              <h3>Dashboard concept</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="about" class="full-site-modal feature-modal about-modal" data-animation="spotlightRise" aria-hidden="true">
+      <div class="feature-modal-shell">
+        <header class="modal-header feature-modal-header">
+          <div>
+            <span class="modal-kicker">About Me</span>
+            <h3>Builder in progress</h3>
+          </div>
+          <button type="button" class="modal-close about-close" data-close aria-label="Close about modal"></button>
+        </header>
+
+        <div class="modal-body feature-modal-body">
+          <div class="profile-card">
+            <img src="./assets/img4.jpg" alt="Michael Maton headshot">
+            <div class="profile-ring"></div>
+          </div>
+
+          <div class="feature-copy">
+            <p class="eyebrow">Michael Maton</p>
+            <h2>Learning fast, shipping cleaner, and getting better one build at a time.</h2>
+            <p>
+              I am building the muscle for clean layouts, interactive UI, and thoughtful user experiences. Every project is another rep toward sharper code and better design instincts.
+            </p>
+
+            <div class="stat-grid">
+              <div class="stat-card">
+                <strong>01</strong>
+                <span>Static site foundations</span>
+              </div>
+              <div class="stat-card">
+                <strong>02</strong>
+                <span>JavaScript interactions</span>
+              </div>
+              <div class="stat-card">
+                <strong>03</strong>
+                <span>Cleaner visual systems</span>
+              </div>
+            </div>
+
+            <div class="feature-actions">
+              <a class="feature-link" href="mailto:mrmatonski@gmail.com">
+                <i class="fas fa-envelope"></i>
+                mrmatonski@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="contact" class="full-site-modal feature-modal contact-modal" data-animation="spotlightRise" aria-hidden="true">
+      <div class="feature-modal-shell">
+        <header class="modal-header feature-modal-header">
+          <div>
+            <span class="modal-kicker">Contact</span>
+            <h3>Start the conversation</h3>
+          </div>
+          <button type="button" class="modal-close" data-close aria-label="Close contact modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+
+        <div class="modal-body feature-modal-body contact-layout">
+          <div class="feature-copy">
+            <p class="eyebrow">Available for project chats</p>
+            <h2>Have an idea, a page, or a build that needs a sharper finish?</h2>
+            <p>
+              Send over the details and I will help shape the next step. Simple, direct, and ready when you are.
+            </p>
+
+            <div class="contact-stack">
+              <a class="contact-card" href="mailto:mrmatonski@gmail.com">
+                <i class="fas fa-envelope"></i>
+                <span>
+                  <strong>Email</strong>
+                  mrmatonski@gmail.com
+                </span>
+              </a>
+              <div class="contact-card">
+                <i class="fas fa-bolt"></i>
+                <span>
+                  <strong>Focus</strong>
+                  Portfolio pages, UI cleanup, and interaction polish
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-panel">
+            <div class="signal-row">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <h4>Project pulse</h4>
+            <div class="pulse-list">
+              <div>
+                <span>Idea</span>
+                <strong>Ready</strong>
+              </div>
+              <div>
+                <span>Design</span>
+                <strong>Sharp</strong>
+              </div>
+              <div>
+                <span>Code</span>
+                <strong>Clean</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="web-1" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Food website</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close food website modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-1.jpg" alt="Food website project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Responsive food website</strong></p>
+            <p>A polished restaurant-style layout built to highlight menu items, imagery, and calls to action.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="web-2" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Restaurant landing page</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close restaurant landing page modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-2.jpg" alt="Restaurant landing page project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Restaurant landing page</strong></p>
+            <p>A focused landing page concept with strong visuals and simple conversion points.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="web-3" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Product website</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close product website modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-3.jpg" alt="Product website project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Product website</strong></p>
+            <p>A clean product-focused page designed for quick scanning and clear next steps.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="ui-1" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Mobile app interface</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close mobile app interface modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-4.jpg" alt="Mobile app interface project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Mobile app interface</strong></p>
+            <p>A UI design concept with balanced spacing, simple hierarchy, and reusable interface patterns.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="app-1" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Booking app</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close booking app modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-5.jpg" alt="Booking app project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Booking app</strong></p>
+            <p>An app concept for browsing availability, choosing options, and moving quickly through booking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="app-2" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Fitness app</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close fitness app modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-6.jpg" alt="Fitness app project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Fitness app</strong></p>
+            <p>A mobile app idea for tracking workouts, goals, and progress in a straightforward flow.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="app-3" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Food delivery app</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close food delivery app modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-7.jpg" alt="Food delivery app project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Food delivery app</strong></p>
+            <p>An app layout focused on browsing meals, comparing options, and placing orders with less friction.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="ui-2" class="modal" data-animation="slideInOutTop" aria-hidden="true">
+      <div class="modal-dialog">
+        <header class="modal-header">
+          <h3>Dashboard concept</h3>
+          <button type="button" class="modal-close" data-close aria-label="Close dashboard concept modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </header>
+        <div class="modal-body">
+          <div class="img-wrapper">
+            <img src="./assets/portfolio-8.jpg" alt="Dashboard concept project">
+          </div>
+          <div class="text-wrapper">
+            <p><strong>Dashboard concept</strong></p>
+            <p>A dashboard UI concept for organizing key metrics and actions into an easy-to-scan workspace.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
